@@ -1,0 +1,23 @@
+{
+  "name": "multica-cli-plugin",
+  "version": "0.1.0",
+  "description": "Multica CLI 公共封装：把任意 Agent 能力封装成可编程 API（Node 零依赖）",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./multica": "./src/multica.js",
+    "./config": "./src/config.js",
+    "./gateway": "./src/gateway.js"
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test test/smoke.test.mjs",
+    "example": "node examples/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["multica", "cli", "agent", "plugin", "llm", "ai"],
+  "license": "MIT"
+}
